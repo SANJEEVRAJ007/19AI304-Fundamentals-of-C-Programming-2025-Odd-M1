@@ -271,7 +271,6 @@ int main()
         "Special Symbol");
     return 0;
 }
-
 # Output:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e3a6a0a3-94e0-40c1-92a5-41656f22ef78" />
 
