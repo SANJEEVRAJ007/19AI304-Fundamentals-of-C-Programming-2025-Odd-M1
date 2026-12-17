@@ -25,8 +25,47 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    // 1. Integer Literals (Decimal, Octal, Hexadecimal)
+    int decimalLit = 42;          // Base 10
+    int octalLit = 052;           // Base 8 (starts with 0) -> equals 42
+    int hexLit = 0x2A;            // Base 16 (starts with 0x) -> equals 42
+
+    // 2. Floating-Point Literals (Standard and Exponential/Scientific)
+    float floatLit = 3.14f;       // 'f' suffix specifies float instead of double
+    double expLit = 2.5e3;        // 2.5 * 10^3 = 2500.0
+
+    // 3. Character Literals (Single quotes)
+    char charLit = 'A';           // Standard character
+    char escapeLit = '\n';        // Escape sequence character (newline)
+
+    // 4. String Literals (Double quotes, automatically null-terminated '\0')
+    char stringLit[] = "Hello, C Programming!";
+
+    // Printing all literals
+    printf("--- Integer Literals ---\n");
+    printf("Decimal: %d\n", decimalLit);
+    printf("Octal (052 in decimal): %d\n", octalLit);
+    printf("Hexadecimal (0x2A in decimal): %d\n\n", hexLit);
+
+    printf("--- Floating-Point Literals ---\n");
+    printf("Float: %.2f\n", floatLit);
+    printf("Exponential (2.5e3): %.1lf\n\n", expLit);
+
+    printf("--- Character Literals ---\n");
+    printf("Character: %c\n", charLit);
+    printf("Using newline escape literal:%cNext line started!\n\n", escapeLit);
+
+    printf("--- String Literal ---\n");
+    printf("String: %s\n", stringLit);
+
+    return 0;
+}
+
+# Output:<img width="1791" height="866" alt="image" src="https://github.com/user-attachments/assets/829b1818-50d6-468a-9b55-3052768ff155" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -56,8 +95,21 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define MAX_SCORE 100
+
+int main() {
+    const float PI = 3.14f;
+
+    printf("Macro Constant (MAX_SCORE): %d\n", MAX_SCORE);
+    printf("Constant Variable (PI): %.2f\n", PI);
+
+    return 0;
+}
+
+# Output:<img width="1810" height="775" alt="image" src="https://github.com/user-attachments/assets/3914d51d-5775-4462-9d4a-d7cf8a8e9e2d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +133,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-# Output:
+#include <stdio.h>
+
+int main() {
+    int integerVal = 42;
+    float floatVal = 3.14f;
+    double doubleVal = 123.456789;
+    char charVal = 'A';
+
+    printf("Integer value: %d\n", integerVal);
+    printf("Float value: %f\n", floatVal);
+    printf("Double value: %lf\n", doubleVal);
+    printf("Character value: %c\n", charVal);
+
+    return 0;
+}
+
+# Output:<img width="1412" height="417" alt="image" src="https://github.com/user-attachments/assets/efde8424-4648-456c-bf8a-84ccfe06c7ae" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -119,8 +188,40 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Addition (%d + %d) = %d\n", a, b, a + b);
+    printf("Subtraction (%d - %d) = %d\n", a, b, a - b);
+    printf("Multiplication (%d * %d) = %d\n", a, b, a * b);
+
+    if (b != 0) {
+        printf("Division (%d / %d) = %d\n", a, b, a / b);
+        printf("Remainder (%d %% %d) = %d\n", a, b, a % b);
+    } else {
+        printf("Division and Remainder: Undefined (division by zero)\n");
+    }
+
+    printf("\n--- Bitwise Operations ---\n");
+    printf("Bitwise AND (%d & %d) = %d\n", a, b, a & b);
+    printf("Bitwise OR (%d | %d) = %d\n", a, b, a | b);
+    printf("Bitwise XOR (%d ^ %d) = %d\n", a, b, a ^ b);
+    printf("Left Shift (%d << 1) = %d\n", a, a << 1);
+    printf("Right Shift (%d >> 1) = %d\n", a, a >> 1);
+    printf("Bitwise NOT (~%d) = %d\n", a, ~a);
+    printf("Bitwise NOT (~%d) = %d\n", b, ~b);
+
+    return 0;
+}
+
+# Output:<img width="1712" height="812" alt="image" src="https://github.com/user-attachments/assets/37d423e4-0b4c-46c2-a48a-240306ac7820" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -164,8 +265,30 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ? (
+        (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+         ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+        ? printf("%c is a Vowel.\n", ch)
+        : printf("%c is a Consonant.\n", ch)
+    ) : (
+        (ch >= '0' && ch <= '9')
+        ? printf("%c is a Digit.\n", ch)
+        : printf("%c is a Special Symbol.\n", ch)
+    );
+
+    return 0;
+}
+
+# Output:<img width="1532" height="552" alt="image" src="https://github.com/user-attachments/assets/7dc9b153-dcd7-4121-91c1-c4637cdc304e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
