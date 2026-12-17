@@ -26,7 +26,28 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+int main() {
+    int decimalLiteral = 42;
+    int octalLiteral = 052;
+    int hexLiteral = 0x2A;
+    float floatLiteral = 3.14f;
+    double exponentLiteral = 1.5e2;
+    char charLiteral = 'A';
+    char escapeCharLiteral = '\n';
+    char stringLiteral[] = "Hello, C Programming!";
+    printf("Decimal Integer Literal: %d\n", decimalLiteral);
+    printf("Octal Integer Literal (052): %d\n", octalLiteral);
+    printf("Hexadecimal Integer Literal (0x2A): %d\n", hexLiteral);
+    printf("Float Literal: %.2f\n", floatLiteral);
+    printf("Scientific Notation Literal: %.1f\n", exponentLiteral);
+    printf("Character Literal: %c\n", charLiteral);
+    printf("Escape Sequence Literal (newline):%c", escapeCharLiteral);
+    printf("String Literal: %s\n", stringLiteral);
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f86198c-69c1-4201-9413-e540a33a510c" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +78,18 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define MACRO_CONST 100
+
+int main() {
+    const float VAR_CONST = 3.14;
+    printf("Macro Constant: %d\n", MACRO_CONST);
+    printf("Constant Variable: %.2f\n", VAR_CONST);
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fc096a5d-00c0-467b-9295-5ac6d5c7ba8e" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +113,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int integerVal = 25;
+    float floatVal = 12.34f;
+    double doubleVal = 123.456789;
+    char charVal = 'G';
+    printf("Integer value: %d\n", integerVal);
+    printf("Float value: %.2f\n", floatVal);
+    printf("Double value: %.6lf\n", doubleVal);
+    printf("Character value: %c\n", charVal);
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2beab15e-72af-45aa-89b8-8032103cdcea" />
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +166,35 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+int main() {
+    int a, b;
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Addition: %d\n", a + b);
+    printf("Subtraction: %d\n", a - b);
+    printf("Multiplication: %d\n", a * b);
+    if (b != 0) {
+        printf("Division: %d\n", a / b);
+        printf("Remainder: %d\n", a % b);
+    } else {
+        printf("Division: Undefined (division by zero)\n");
+        printf("Remainder: Undefined (division by zero)\n");
+    }
+    printf("\n--- Bitwise Operations ---\n");
+    printf("Bitwise AND (a & b): %d\n", a & b);
+    printf("Bitwise OR (a | b): %d\n", a | b);
+    printf("Bitwise XOR (a ^ b): %d\n", a ^ b);
+    printf("Left Shift (a << 1): %d\n", a << 1);
+    printf("Right Shift (a >> 1): %d\n", a >> 1);
+    printf("Bitwise NOT (~a): %d\n", ~a);
+    printf("Bitwise NOT (~b): %d\n", ~b);
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e30cac54-5665-458e-9056-a32cdc750e75" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +239,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+int main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z'))
+        ? ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+            ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+               ? printf("%c is a Vowel.\n", ch)
+               : printf("%c is a Consonant.\n", ch))
+        : ((ch >= '0' && ch <= '9')
+               ? printf("%c is a Digit.\n", ch)
+               : printf("%c is a Special Symbol.\n", ch));
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/23b377a3-64bf-4376-9838-438e272604b2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
